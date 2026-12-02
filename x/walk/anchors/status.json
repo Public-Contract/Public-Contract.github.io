@@ -1,29 +1,24 @@
 {
   "schema": "PUBLIC_CONTRACT_OTS_ANCHOR_V1",
-  "seq": 254,
-  "checkpoint_tip": "d5c927576c55b576789cd7a9e6b13c96ae20efee3287d307dd83e344a211a5e6",
-  "canonical_preimage": "/x/walk/anchors/00000254.preimage.json",
-  "proof": "/x/walk/anchors/00000254.preimage.json.ots",
+  "seq": 255,
+  "checkpoint_tip": "fe89300d4820319a0e99ce5b1795282eee8dca05161cdd2781f3ffa804274a26",
+  "canonical_preimage": "/x/walk/anchors/00000255.preimage.json",
+  "proof": "/x/walk/anchors/00000255.preimage.json.ots",
   "proof_method": "OpenTimestamps",
-  "ots_status": "confirmed",
-  "submitted_at": "2026-12-01T16:32:27Z",
-  "checked_at": "2026-12-01T23:04:08Z",
+  "ots_status": "pending",
+  "submitted_at": "2026-12-02T14:05:13Z",
+  "checked_at": "2026-12-02T14:05:13Z",
   "pending_calendars": [
-    "https://alice.btc.calendar.opentimestamps.org",
-    "https://bob.btc.calendar.opentimestamps.org",
+    "https://btc.calendar.catallaxy.com",
     "https://finney.calendar.eternitywall.com",
-    "https://btc.calendar.catallaxy.com"
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://alice.btc.calendar.opentimestamps.org"
   ],
-  "bitcoin_block_heights": [
-    978358,
-    978360,
-    978363,
-    978371
-  ],
+  "bitcoin_block_heights": [],
   "verification": {
     "binding_rule": "sha256(canonical_preimage) == checkpoint_tip",
     "confirmation_rule": "confirmed only when the upgraded proof carries a BitcoinBlockHeaderAttestation"
   },
-  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and the upgraded OpenTimestamps proof carries a Bitcoin block attestation.",
+  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and public OpenTimestamps calendars have accepted the timestamp request. Bitcoin confirmation is not yet claimed.",
   "what_this_does_not_establish": "This timestamp does not independently prove the truth of the MIR event behind the checkpoint. It externally timestamps Public Contract's committed checkpoint evidence."
 }
