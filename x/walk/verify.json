@@ -1,12 +1,12 @@
 {
   "schema": "PUBLIC_CONTRACT_VERIFICATION_SURFACE_V1",
-  "seq": 260,
-  "tip": "ef8a382949468094c2d7f09e4f581a129e34e263b50d5c47c5e80b9d0db04aad",
+  "seq": 261,
+  "tip": "bb229e7dae6fb757c7d713f74955c365e2a874c438d392f03493a6f98348523d",
   "status": "/x/walk/status",
-  "checkpoint": "/x/walk/checkpoints/00000260.json",
+  "checkpoint": "/x/walk/checkpoints/00000261.json",
   "checkpoint_spec": "/x/walk/checkpoint-spec.json",
-  "canonical_preimage": "/x/walk/anchors/00000260.preimage.json",
-  "ots_proof": "/x/walk/anchors/00000260.preimage.json.ots",
+  "canonical_preimage": "/x/walk/anchors/00000261.preimage.json",
+  "ots_proof": "/x/walk/anchors/00000261.preimage.json.ots",
   "ots_status": "/x/walk/anchors/status.json",
   "ots_state": "pending",
   "verification_sequence": [
