@@ -1,18 +1,18 @@
 {
   "schema": "PUBLIC_CONTRACT_OTS_ANCHOR_V1",
-  "seq": 259,
-  "checkpoint_tip": "f5ebb4ce519ca5131875fb8e449d87709fed6a68e906cd61ec68e937806f4275",
-  "canonical_preimage": "/x/walk/anchors/00000259.preimage.json",
-  "proof": "/x/walk/anchors/00000259.preimage.json.ots",
+  "seq": 260,
+  "checkpoint_tip": "ef8a382949468094c2d7f09e4f581a129e34e263b50d5c47c5e80b9d0db04aad",
+  "canonical_preimage": "/x/walk/anchors/00000260.preimage.json",
+  "proof": "/x/walk/anchors/00000260.preimage.json.ots",
   "proof_method": "OpenTimestamps",
   "ots_status": "pending",
-  "submitted_at": "2026-12-05T01:16:07Z",
-  "checked_at": "2026-12-05T02:02:09Z",
+  "submitted_at": "2026-12-05T09:43:11Z",
+  "checked_at": "2026-12-05T09:43:11Z",
   "pending_calendars": [
     "https://finney.calendar.eternitywall.com",
+    "https://bob.btc.calendar.opentimestamps.org",
     "https://alice.btc.calendar.opentimestamps.org",
-    "https://btc.calendar.catallaxy.com",
-    "https://bob.btc.calendar.opentimestamps.org"
+    "https://btc.calendar.catallaxy.com"
   ],
   "bitcoin_block_heights": [],
   "verification": {
