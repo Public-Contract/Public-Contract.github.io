@@ -1,28 +1,24 @@
 {
   "schema": "PUBLIC_CONTRACT_OTS_ANCHOR_V1",
-  "seq": 274,
-  "checkpoint_tip": "445dedb994b55bc30388856bd646c5c3692f7be0d5f82b0cd1cc5dea70722ad6",
-  "canonical_preimage": "/x/walk/anchors/00000274.preimage.json",
-  "proof": "/x/walk/anchors/00000274.preimage.json.ots",
+  "seq": 275,
+  "checkpoint_tip": "9e0e528cc58df61c3494eb16c102d4877f656a2df02cb5b3ba103fcbff8a901c",
+  "canonical_preimage": "/x/walk/anchors/00000275.preimage.json",
+  "proof": "/x/walk/anchors/00000275.preimage.json.ots",
   "proof_method": "OpenTimestamps",
-  "ots_status": "confirmed",
-  "submitted_at": "2026-12-11T21:18:02Z",
-  "checked_at": "2026-12-12T09:25:33Z",
+  "ots_status": "pending",
+  "submitted_at": "2026-12-12T11:25:27Z",
+  "checked_at": "2026-12-12T11:25:27Z",
   "pending_calendars": [
-    "https://finney.calendar.eternitywall.com",
-    "https://btc.calendar.catallaxy.com",
     "https://alice.btc.calendar.opentimestamps.org",
-    "https://bob.btc.calendar.opentimestamps.org"
+    "https://finney.calendar.eternitywall.com",
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://btc.calendar.catallaxy.com"
   ],
-  "bitcoin_block_heights": [
-    979731,
-    979748,
-    979741
-  ],
+  "bitcoin_block_heights": [],
   "verification": {
     "binding_rule": "sha256(canonical_preimage) == checkpoint_tip",
     "confirmation_rule": "confirmed only when the upgraded proof carries a BitcoinBlockHeaderAttestation"
   },
-  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and the upgraded OpenTimestamps proof carries a Bitcoin block attestation.",
+  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and public OpenTimestamps calendars have accepted the timestamp request. Bitcoin confirmation is not yet claimed.",
   "what_this_does_not_establish": "This timestamp does not independently prove the truth of the MIR event behind the checkpoint. It externally timestamps Public Contract's committed checkpoint evidence."
 }
