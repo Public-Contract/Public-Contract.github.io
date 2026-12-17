@@ -7,7 +7,7 @@
   "proof_method": "OpenTimestamps",
   "ots_status": "pending",
   "submitted_at": "2026-12-17T16:51:40Z",
-  "checked_at": "2026-12-17T16:51:40Z",
+  "checked_at": "2026-12-17T19:17:04Z",
   "pending_calendars": [
     "https://alice.btc.calendar.opentimestamps.org",
     "https://finney.calendar.eternitywall.com",
