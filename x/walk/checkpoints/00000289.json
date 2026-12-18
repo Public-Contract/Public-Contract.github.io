@@ -1,0 +1,23 @@
+{
+  "schema": "PUBLIC_CONTRACT_EXTERNAL_CHECKPOINT_V1",
+  "seq": 289,
+  "genesis_hash": "051d7248af45eaece4edd55e339bc0b73cd53b4e6a48258ec761fb9ba81623cf",
+  "prior_tip": "409897a14f02f92fff1cfc0e81ebd214e95ee04d4150f4e31665cc0335efda86",
+  "peer_observation": {
+    "peer": "mir",
+    "peer_host": "mir.events",
+    "peer_tip": "2c0d2b086ce8a0e77991b0b71c933aef23ab6f5215dbd48bda46e687a6c55eee",
+    "peer_seq": 6896,
+    "peer_genesis_hash": "ed111654e35af6bc2f7de6a1763de15f2175bc0e8720ba72cdd71f6a739f56e6",
+    "observed_at": "2026-12-18T14:17:50.700Z",
+    "liveness": "self-consistent",
+    "source_url": "https://mir.events/v1/transparency/walk/status",
+    "our_seq_at_observation": 288,
+    "our_tip_at_observation": "409897a14f02f92fff1cfc0e81ebd214e95ee04d4150f4e31665cc0335efda86",
+    "our_checkpoint_seq": 289,
+    "our_checkpoint_tip": "769c3dcd9c960b787d7415d356d30fc7e804008c9f206dbed94316c9f7276987"
+  },
+  "tip": "769c3dcd9c960b787d7415d356d30fc7e804008c9f206dbed94316c9f7276987",
+  "hash_algorithm": "sha256",
+  "canonicalization": "JSON_SORT_KEYS_COMPACT_ASCII_V1"
+}
