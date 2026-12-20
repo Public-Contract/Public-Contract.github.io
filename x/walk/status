@@ -1,6 +1,5 @@
 {
-  "tip": "61006048f434b6b379046254b2beabd17c4833bd562b79b27ebf64b02a65db82",
-  "seq": 299,
-  "genesis_hash": "051d7248af45eaece4edd55e339bc0b73cd53b4e6a48258ec761fb9ba81623cf",
-  "verify": "/x/walk/verify.json"
+  "tip": "76b0022ba2e7154fffaf7c5ee9933530988f3e159763b1e9440d749b17033364",
+  "seq": 300,
+  "genesis_hash": "051d7248af45eaece4edd55e339bc0b73cd53b4e6a48258ec761fb9ba81623cf"
 }
