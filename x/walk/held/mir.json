@@ -2,9 +2,23 @@
   "schema": "PUBLIC_CONTRACT_PEER_OBSERVATIONS_V1",
   "holder": "public-contract.github.io",
   "peer": "mir",
-  "count": 301,
+  "count": 302,
   "newest_first": true,
   "tips": [
+    {
+      "peer": "mir",
+      "peer_host": "mir.events",
+      "peer_tip": "1345297a0128b83e2993ab70eaf69b81467b88a351c14d7dcbb35ae453adac1c",
+      "peer_seq": 6963,
+      "peer_genesis_hash": "ed111654e35af6bc2f7de6a1763de15f2175bc0e8720ba72cdd71f6a739f56e6",
+      "observed_at": "2026-12-21T09:32:27.453Z",
+      "liveness": "self-consistent",
+      "source_url": "https://mir.events/v1/transparency/walk/status",
+      "our_seq_at_observation": 302,
+      "our_tip_at_observation": "5b765f2214181c2285f6b1c074163af4fff204e74cafe7240060e5d87644f4d1",
+      "our_checkpoint_seq": 303,
+      "our_checkpoint_tip": "95ef3e6fd964028611051747189112827f3f56d67a97ce614ea79e541cba6a4f"
+    },
     {
       "peer": "mir",
       "peer_host": "mir.events",
