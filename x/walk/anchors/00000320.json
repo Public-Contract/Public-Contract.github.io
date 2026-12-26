@@ -7,7 +7,7 @@
   "proof_method": "OpenTimestamps",
   "ots_status": "pending",
   "submitted_at": "2026-12-26T01:33:45Z",
-  "checked_at": "2026-12-26T01:33:45Z",
+  "checked_at": "2026-12-26T01:41:16Z",
   "pending_calendars": [
     "https://btc.calendar.catallaxy.com",
     "https://alice.btc.calendar.opentimestamps.org",
