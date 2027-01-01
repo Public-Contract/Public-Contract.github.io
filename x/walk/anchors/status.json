@@ -1,27 +1,24 @@
 {
   "schema": "PUBLIC_CONTRACT_OTS_ANCHOR_V1",
-  "seq": 343,
-  "checkpoint_tip": "32308c33cd7042a87a54184fef9c2d335ebbd9f5a3d2997ebd757553919759db",
-  "canonical_preimage": "/x/walk/anchors/00000343.preimage.json",
-  "proof": "/x/walk/anchors/00000343.preimage.json.ots",
+  "seq": 344,
+  "checkpoint_tip": "a617a33a88a3f865fe3d3d218094906056def43ea41d02a110d75f596f7c0610",
+  "canonical_preimage": "/x/walk/anchors/00000344.preimage.json",
+  "proof": "/x/walk/anchors/00000344.preimage.json.ots",
   "proof_method": "OpenTimestamps",
-  "ots_status": "confirmed",
-  "submitted_at": "2027-01-01T11:43:57Z",
-  "checked_at": "2027-01-01T15:23:10Z",
+  "ots_status": "pending",
+  "submitted_at": "2027-01-01T20:20:20Z",
+  "checked_at": "2027-01-01T20:20:20Z",
   "pending_calendars": [
     "https://alice.btc.calendar.opentimestamps.org",
-    "https://bob.btc.calendar.opentimestamps.org",
+    "https://btc.calendar.catallaxy.com",
     "https://finney.calendar.eternitywall.com",
-    "https://btc.calendar.catallaxy.com"
+    "https://bob.btc.calendar.opentimestamps.org"
   ],
-  "bitcoin_block_heights": [
-    982616,
-    982617
-  ],
+  "bitcoin_block_heights": [],
   "verification": {
     "binding_rule": "sha256(canonical_preimage) == checkpoint_tip",
     "confirmation_rule": "confirmed only when the upgraded proof carries a BitcoinBlockHeaderAttestation"
   },
-  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and the upgraded OpenTimestamps proof carries a Bitcoin block attestation.",
+  "what_this_establishes": "The canonical checkpoint preimage hashes exactly to the published checkpoint tip, and public OpenTimestamps calendars have accepted the timestamp request. Bitcoin confirmation is not yet claimed.",
   "what_this_does_not_establish": "This timestamp does not independently prove the truth of the MIR event behind the checkpoint. It externally timestamps Public Contract's committed checkpoint evidence."
 }
